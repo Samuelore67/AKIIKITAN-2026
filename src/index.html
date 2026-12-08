@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKIIKITAN Live Concert VOL II | Fastest Fingers Airtime Giveaway</title>
+  <link rel="shortcut icon" href="images/akiikitan 2026.png" type="image/x-icon">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind Custom Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['Cinzel', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          colors: {
+            royal: {
+              950: '#0d041a',
+              900: '#130724',
+              800: '#1e0b36',
+              700: '#2d124f'
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-royal-950 text-white min-h-screen flex flex-col selection:bg-amber-500 selection:text-royal-950 overflow-x-hidden antialiased">
+
+  <!-- Ambient Royal Purple & Metallic Gold Background Glows -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10" aria-hidden="true">
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[90vw] max-w-4xl h-96 bg-purple-700/25 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/3 -right-24 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 -left-24 w-96 h-96 bg-indigo-800/25 rounded-full blur-3xl"></div>
+  </div>
+
+  <!-- Custom Non-Blocking Toast Notification Container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-[92vw] sm:max-w-sm w-full pointer-events-none"></div>
+
+  <!-- ======================================================================= -->
+  <!-- TOP STICKY HEADER WITH LIVE NIGERIA TIME (WAT) CLOCK                    -->
+  <!-- ======================================================================= -->
+  <header class="w-full border-b border-amber-500/20 bg-royal-900/85 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-royal-950 font-extrabold shadow-lg shadow-amber-500/20 shrink-0">
+          <i class="fa-solid fa-music"></i>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-sm sm:text-base tracking-wide bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-transparent block leading-tight">
+            AKIIKITAN VOL II
+          </span>
+          <span class="text-[11px] text-purple-200/80 block">Convener: Emmanuel Olaoluwa</span>
+        </div>
+      </div>
+
+      <!-- Current Nigeria Time (WAT) Live Digital Clock -->
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-royal-950/90 text-amber-300 border border-amber-400/35 shadow-inner">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+        <span class="text-purple-200/80 hidden sm:inline">CURRENT NIGERIA TIME (WAT):</span>
+        <span class="text-purple-200/80 sm:hidden">NG TIME:</span>
+        <span id="nigeria-live-clock" class="font-mono font-bold text-amber-300 tracking-wide">--:--:-- --</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN CONTENT AREA                                                       -->
+  <!-- ======================================================================= -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-10">
+
+    <!-- HERO SECTION -->
+    <section class="text-center space-y-4">
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-800/90 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-medium shadow-md">
+          <i class="fa-solid fa-bolt text-amber-400"></i>
+          <span>OFFICIAL CONCERT SIDE ATTRACTION • FASTEST FINGERS</span>
+        </div>
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-purple-900/70 border border-purple-400/30 text-purple-200 text-xs font-semibold shadow-md">
+          <i class="fa-solid fa-hand-holding-heart text-amber-400"></i>
+          <span>Sponsored by: <strong class="text-amber-300">Anonymous</strong></span>
+        </div>
+      </div>
+
+      <h1 class="font-display text-4xl sm:text-6xl font-black tracking-tight uppercase leading-none">
+        <span class="bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 bg-clip-text text-transparent drop-shadow-sm">
+          AKIIKITAN
+        </span>
+        <span class="block text-xl sm:text-3xl font-sans font-extrabold tracking-widest text-white mt-1.5">
+          LIVE CONCERT
+          <span class="inline-block px-2.5 py-0.5 rounded-lg bg-gradient-to-r from-amber-500 to-amber-600 text-royal-950 text-base sm:text-xl align-middle ml-1">
+            VOL II
+          </span>
+        </span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-sm sm:text-base text-purple-200/90 leading-relaxed">
+        Get ready for the ultimate live concert experience! Register below to unlock your participant dashboard and compete in the
+        <strong class="text-amber-300">₦500 Fastest Fingers Airtime Drop</strong> across
+        <strong class="text-yellow-400">MTN</strong>, <strong class="text-red-400">Airtel</strong>, and <strong class="text-emerald-400">Glo</strong>
+        the exact second the concert begins.
+      </p>
+
+      <!-- Event Metadata Pills -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto pt-2 text-left">
+        <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-royal-800/70 border border-purple-500/20 backdrop-blur-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+            <i class="fa-regular fa-calendar-check text-lg"></i>
+          </div>
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-purple-300/70 font-semibold">Concert Date</p>
+            <p class="text-xs sm:text-sm font-bold text-white">Fri, 11th Dec, 2026</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-royal-800/70 border border-purple-500/20 backdrop-blur-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+            <i class="fa-regular fa-clock text-lg"></i>
+          </div>
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-purple-300/70 font-semibold">Time & Red Carpet</p>
+            <p class="text-xs sm:text-sm font-bold text-white">6:00 PM – 6:00 AM</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-royal-800/70 border border-purple-500/20 backdrop-blur-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-location-dot text-lg"></i>
+          </div>
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-wider text-purple-300/70 font-semibold">Venue</p>
+            <p class="text-xs sm:text-sm font-bold text-white truncate" title="Mountain of Restoration Prayer Ground, 3/15 Sunday Akinola St, Ire 2, Agunfoye, Igbogbo, Ikorodu, Lagos">
+              Igbogbo, Ikorodu, Lagos
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 1: REGISTRATION GATE (Visible before participant registers)      -->
+    <!-- ===================================================================== -->
+    <section id="registration-gate" class="max-w-lg mx-auto">
+      <div class="relative rounded-3xl bg-gradient-to-b from-royal-800 to-royal-900 border border-amber-500/40 p-6 sm:p-8 shadow-2xl shadow-purple-950/80">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Step 1 of 2 • Entry Gate</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">Unlock Giveaway Access</h2>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 text-xl shrink-0">
+            <i class="fa-solid fa-ticket"></i>
+          </div>
+        </div>
+
+        <p class="text-sm text-purple-200/85 mb-6 leading-relaxed">
+          Enter your <span class="text-white font-semibold">Full Name</span> and <span class="text-white font-semibold">Phone Number</span> to generate your Participant Pass and view the live countdown to the airtime drop.
+        </p>
+
+        <!-- Inline Form Error Alert (Reserved space prevents layout shift) -->
+        <div id="form-error-box" class="hidden mb-4 p-3 rounded-xl bg-red-950/90 border border-red-500/50 text-red-200 text-xs font-medium flex items-center gap-2">
+          <i class="fa-solid fa-circle-exclamation text-red-400 shrink-0"></i>
+          <span id="form-error-text"></span>
+        </div>
+
+        <form id="registration-form" class="space-y-4" novalidate>
+          <div>
+            <label for="full-name" class="block text-xs font-semibold uppercase tracking-wider text-purple-200 mb-1.5">
+              Full Name <span class="text-amber-400">*</span>
+            </label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-purple-300/70 pointer-events-none">
+                <i class="fa-solid fa-user"></i>
+              </span>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                autocomplete="name"
+                required
+                placeholder="e.g. Adebayo Oluwaseun"
+                class="w-full pl-10 pr-4 py-3.5 rounded-xl bg-royal-950/90 border border-purple-500/30 text-white placeholder-purple-400/40 focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 transition text-sm sm:text-base"
+              >
+            </div>
+          </div>
+
+          <div>
+            <label for="phone-number" class="block text-xs font-semibold uppercase tracking-wider text-purple-200 mb-1.5">
+              Phone Number <span class="text-amber-400">*</span>
+            </label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-purple-300/70 pointer-events-none">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <input
+                type="tel"
+                id="phone-number"
+                name="phoneNumber"
+                autocomplete="tel"
+                required
+                placeholder="e.g. 0801 234 5678"
+                class="w-full pl-10 pr-4 py-3.5 rounded-xl bg-royal-950/90 border border-purple-500/30 text-white placeholder-purple-400/40 focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 transition text-sm sm:text-base"
+              >
+            </div>
+          </div>
+
+          <div>
+            <label for="preferred-network" class="block text-xs font-semibold uppercase tracking-wider text-purple-200 mb-1.5">
+              Preferred Network (Optional)
+            </label>
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-purple-300/70 pointer-events-none">
+                <i class="fa-solid fa-tower-cell"></i>
+              </span>
+              <select
+                id="preferred-network"
+                name="preferredNetwork"
+                class="w-full pl-10 pr-10 py-3.5 rounded-xl bg-royal-950/90 border border-purple-500/30 text-white focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 transition text-sm sm:text-base appearance-none"
+              >
+                <option value="All Networks">All Networks (MTN / Airtel / Glo)</option>
+                <option value="MTN">MTN Nigeria</option>
+                <option value="Airtel">Airtel Nigeria</option>
+                <option value="Glo">Glo Nigeria</option>
+              </select>
+              <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-purple-300/70 pointer-events-none">
+                <i class="fa-solid fa-chevron-down text-xs"></i>
+              </span>
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full mt-2 py-4 px-6 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-royal-950 font-extrabold text-sm sm:text-base uppercase tracking-wider shadow-lg shadow-amber-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Enter Giveaway Dashboard</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 2: PARTICIPANT DASHBOARD & LIVE GIVEAWAY VAULT                   -->
+    <!-- ===================================================================== -->
+    <div id="participant-dashboard" class="hidden space-y-8">
+
+      <!-- Participant Pass Card -->
+      <section class="rounded-3xl bg-gradient-to-r from-royal-800 via-royal-900 to-royal-800 border border-amber-500/35 p-5 sm:p-6 shadow-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-4 min-w-0">
+            <div id="dash-avatar" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-royal-950 font-black text-xl sm:text-2xl flex items-center justify-center shrink-0 shadow-md">
+              A
+            </div>
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                  <i class="fa-solid fa-circle-check"></i> Verified Participant
+                </span>
+                <span id="dash-pass-id" class="font-mono text-xs font-bold text-amber-300 bg-royal-950/90 px-2.5 py-0.5 rounded-lg border border-amber-500/25">
+                  PASS #AKK-0000
+                </span>
+              </div>
+              <h2 id="dash-name" class="text-lg sm:text-xl font-extrabold text-white truncate mt-1">Participant Name</h2>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-purple-200/80 mt-0.5">
+                <span><i class="fa-solid fa-phone text-amber-400 mr-1"></i><span id="dash-phone">0800 000 0000</span></span>
+                <span><i class="fa-solid fa-tower-cell text-amber-400 mr-1"></i><span id="dash-network">All Networks</span></span>
+                <span class="hidden md:inline"><i class="fa-regular fa-clock text-amber-400 mr-1"></i>Registered: <span id="dash-time">--</span></span>
+              </div>
+            </div>
+          </div>
+
+          <button
+            id="edit-profile-btn"
+            type="button"
+            class="self-start sm:self-center px-3.5 py-2 rounded-xl bg-royal-950/90 hover:bg-royal-700 text-purple-200 hover:text-white border border-purple-500/30 text-xs font-semibold transition flex items-center gap-1.5 shrink-0 cursor-pointer"
+          >
+            <i class="fa-solid fa-pen-to-square text-amber-400"></i>
+            <span>Reset / Edit Details</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Live Countdown Timer Section -->
+      <section class="rounded-3xl bg-royal-900/90 border border-amber-500/35 p-6 sm:p-8 text-center shadow-2xl space-y-5">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Live Airtime Drop Countdown</span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-white">Time Remaining Until Codes Unlock</h3>
+          <p id="target-date-label" class="text-xs sm:text-sm text-purple-200/80 font-medium">
+            Target Drop: Friday, December 11, 2026 at 6:00 PM (WAT)
+          </p>
+        </div>
+
+        <!-- 4-Box Countdown Grid (Mobile-Safe Sizing) -->
+        <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-xl mx-auto">
+          <div class="rounded-2xl bg-royal-950 border border-amber-500/30 p-3 sm:p-4 shadow-inner">
+            <span id="cd-days" class="font-mono text-2xl sm:text-4xl font-black text-amber-400 block leading-none">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-purple-300/75 font-semibold mt-1.5 block">Days</span>
+          </div>
+          <div class="rounded-2xl bg-royal-950 border border-amber-500/30 p-3 sm:p-4 shadow-inner">
+            <span id="cd-hours" class="font-mono text-2xl sm:text-4xl font-black text-amber-400 block leading-none">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-purple-300/75 font-semibold mt-1.5 block">Hours</span>
+          </div>
+          <div class="rounded-2xl bg-royal-950 border border-amber-500/30 p-3 sm:p-4 shadow-inner">
+            <span id="cd-minutes" class="font-mono text-2xl sm:text-4xl font-black text-amber-400 block leading-none">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-purple-300/75 font-semibold mt-1.5 block">Minutes</span>
+          </div>
+          <div class="rounded-2xl bg-royal-950 border border-amber-500/30 p-3 sm:p-4 shadow-inner">
+            <span id="cd-seconds" class="font-mono text-2xl sm:text-4xl font-black text-white block leading-none">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-purple-300/75 font-semibold mt-1.5 block">Seconds</span>
+          </div>
+        </div>
+
+        <!-- Live Unlocked Banner (Shown when real timer finishes) -->
+        <div id="live-unlocked-banner" class="hidden p-4 rounded-2xl bg-gradient-to-r from-emerald-500/20 via-amber-500/20 to-emerald-500/20 border border-amber-400/50">
+          <p class="text-base sm:text-lg font-extrabold text-amber-300 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-fire text-amber-400 animate-bounce"></i>
+            <span>GIVEAWAY IS LIVE! FASTEST FINGERS DIAL NOW!</span>
+            <i class="fa-solid fa-fire text-amber-400 animate-bounce"></i>
+          </p>
+          <p class="text-xs sm:text-sm text-purple-100 mt-1">
+            Read the PIN digits carefully and dial <strong>*311*PIN#</strong> manually on your phone keypad! First person to recharge wins each ₦500 voucher.
+          </p>
+        </div>
+
+        <!-- Explicit Demo Mode Warning Banner -->
+        <div id="demo-warning-banner" class="hidden p-4 rounded-2xl bg-amber-500/15 border-2 border-dashed border-amber-400 text-left sm:text-center">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400 text-royal-950 text-xs font-black uppercase tracking-wider mb-1.5">
+            <i class="fa-solid fa-eye"></i>
+            <span>DEMO PREVIEW ONLY — SAMPLE CODES (NOT REAL)</span>
+          </div>
+          <p class="text-xs sm:text-sm text-amber-100 leading-relaxed">
+            This is a preview showing how the vault will unlock when the countdown hits zero on
+            <strong>Dec 11, 2026 at 6:00 PM (WAT)</strong>. The sample
+            <span class="font-mono font-bold text-amber-300">0000-0000-0000-0000</span>
+            codes shown below are for demonstration only and cannot be recharged.
+          </p>
+        </div>
+
+        <p class="text-xs text-purple-300/80 max-w-lg mx-auto">
+          <i class="fa-solid fa-circle-info text-amber-400 mr-1"></i>
+          Stay on this dashboard! As soon as the countdown reaches <strong class="text-white">00:00:00:00</strong>, the 3 network airtime recharge codes will appear automatically below without needing to refresh.
+        </p>
+      </section>
+
+      <!-- Fastest Fingers Airtime Vault Section -->
+      <section class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-white flex items-center gap-2">
+              <i class="fa-solid fa-vault text-amber-400"></i>
+              <span>Fastest Fingers Airtime Vault</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-purple-200/80">
+              ₦500 Airtime Voucher for each of the 3 major networks • Sponsored by
+              <span class="text-amber-300 font-semibold">Anonymous</span>
+            </p>
+          </div>
+          <span id="vault-status-badge" class="self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+            <i class="fa-solid fa-lock"></i>
+            <span>Vault Locked Until Drop Time</span>
+          </span>
+        </div>
+
+        <!-- 3 Network Cards Grid -->
+        <div id="network-cards-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- FOOTER & DEMO PREVIEW TOGGLE                                            -->
+  <!-- ======================================================================= -->
+  <footer class="w-full border-t border-purple-500/20 bg-royal-900/90 mt-12">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-purple-300/75">
+      <div class="text-center sm:text-left space-y-1">
+        <p class="font-semibold text-white">AKIIKITAN Live Concert VOL II • Convener: Emmanuel Olaoluwa</p>
+        <p>Mountain of Restoration Prayer Ground, 3/15 Sunday Akinola St, Igbogbo, Ikorodu, Lagos.</p>
+        <p class="text-amber-300/90 font-medium">
+          <i class="fa-solid fa-award mr-1"></i>Airtime Giveaway Sponsored by:
+          <span class="font-bold text-amber-300">Anonymous</span>
+        </p>
+      </div>
+
+      <button
+        id="demo-toggle-btn"
+        type="button"
+        class="px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-royal-700 text-amber-300 border border-amber-500/30 font-semibold transition flex items-center gap-2 cursor-pointer shadow-sm shrink-0"
+        title="Preview how the giveaway vault looks when the countdown finishes"
+      >
+        <i class="fa-solid fa-eye"></i>
+        <span id="demo-toggle-text">Preview How It Works (Demo Mode)</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- CLEAN, MODULAR APPLICATION JAVASCRIPT                                   -->
+  <!-- ======================================================================= -->
+  <script>
+    /**
+     * =========================================================================
+     * ORGANIZER CONFIGURATION (EDIT THIS SECTION TO UPLOAD YOUR AIRTIME CODES)
+     * =========================================================================
+     * Instructions for the Convener / Admin:
+     * 1. `dropDateTime` is locked to Friday, December 11, 2026 at 6:00 PM WAT:
+     *    "2026-12-11T18:00:00+01:00"
+     * 2. On Concert Day, replace the `pin` values below for MTN, Airtel, and
+     *    Glo with your real ₦500 recharge voucher PINs and save/deploy this file.
+     * 3. Anti-copy protection is active: Copy-paste and one-tap dial links are
+     *    disabled so participants must manually type *311*PIN# on their keypad.
+     */
+    const GIVEAWAY_CONFIG = {
+      dropDateTime: "2026-12-11T18:00:00+01:00",
+      dropDisplayLabel: "Friday, December 11, 2026 at 6:00 PM (WAT)",
+      sponsorName: "Anonymous",
+      vouchers: [
+        {
+          id: "mtn",
+          network: "MTN",
+          amount: "₦500",
+          pin: "5582-9041-7734-1290", // <-- PASTE REAL MTN ₦500 PIN HERE
+          demoPin: "0000-0000-0000-0000",
+          altUssd: "*555*PIN#",
+          badgeBg: "bg-yellow-400",
+          badgeText: "text-neutral-950",
+          borderAccent: "border-yellow-400/50",
+          glowColor: "shadow-yellow-500/10"
+        },
+        {
+          id: "airtel",
+          network: "Airtel",
+          amount: "₦500",
+          pin: "4019-8823-6150-9472", // <-- PASTE REAL AIRTEL ₦500 PIN HERE
+          demoPin: "0000-0000-0000-0000",
+          altUssd: "*126*PIN#",
+          badgeBg: "bg-red-600",
+          badgeText: "text-white",
+          borderAccent: "border-red-500/50",
+          glowColor: "shadow-red-500/10"
+        },
+        {
+          id: "glo",
+          network: "Glo",
+          amount: "₦500",
+          pin: "7931-4408-2619-5083", // <-- PASTE REAL GLO ₦500 PIN HERE
+          demoPin: "0000-0000-0000-0000",
+          altUssd: "*123*PIN#",
+          badgeBg: "bg-emerald-600",
+          badgeText: "text-white",
+          borderAccent: "border-emerald-500/50",
+          glowColor: "shadow-emerald-500/10"
+        }
+      ]
+    };
+
+    const STORAGE_KEY = "akiikitan_vol2_participant";
+
+    // Application Runtime State
+    const appState = {
+      isDemoMode: false,
+      lastVaultState: null, // null | "locked" | "live" | "demo"
+      countdownTimerId: null,
+      nigeriaClockTimerId: null,
+      memoryParticipant: null
+    };
+
+    /**
+     * Safe storage wrapper (handles private browsing / restricted iframe storage)
+     */
+    const SafeStorage = {
+      get(key) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : appState.memoryParticipant;
+        } catch (err) {
+          return appState.memoryParticipant;
+        }
+      },
+      set(key, value) {
+        appState.memoryParticipant = value;
+        try {
+          window.localStorage.setItem(key, JSON.stringify(value));
+        } catch (err) {
+          // Silently fall back to in-memory storage
+        }
+      }
+    };
+
+    /**
+     * Display non-blocking toast notification (never uses alert())
+     */
+    function showToast(message, type = "success") {
+      const container = document.getElementById("toast-container");
+      if (!container) return;
+
+      const toast = document.createElement("div");
+      const styles =
+        type === "error"
+          ? "bg-red-950/95 border-red-500/60 text-red-100"
+          : "bg-royal-800/95 border-amber-400/60 text-white";
+      const iconHtml =
+        type === "error"
+          ? '<i class="fa-solid fa-circle-exclamation text-red-400 shrink-0"></i>'
+          : '<i class="fa-solid fa-circle-check text-amber-400 shrink-0"></i>';
+
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl border shadow-xl backdrop-blur-md text-xs sm:text-sm font-medium transition-all duration-300 ${styles}`;
+      toast.innerHTML = `${iconHtml}<span>${escapeHtml(message)}</span>`;
+
+      container.appendChild(toast);
+
+      window.setTimeout(() => {
+        toast.classList.add("opacity-0", "-translate-y-2");
+        window.setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    /**
+     * Escape HTML entities to prevent injection in dynamic templates
+     */
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    /**
+     * Real-time Nigeria Time (WAT / Africa/Lagos) digital clock with UTC+1 fallback
+     */
+    function startNigeriaLiveClock() {
+      const clockEl = document.getElementById("nigeria-live-clock");
+      if (!clockEl) return;
+
+      function formatFallbackWAT(dateObj) {
+        const utcMs = dateObj.getTime() + dateObj.getTimezoneOffset() * 60000;
+        const lagosDate = new Date(utcMs + 3600000); // UTC+1
+        let hours = lagosDate.getHours();
+        const minutes = String(lagosDate.getMinutes()).padStart(2, "0");
+        const seconds = String(lagosDate.getSeconds()).padStart(2, "0");
+        const period = hours >= 12 ? "PM" : "AM";
+        hours = hours % 12 || 12;
+        return `${String(hours).padStart(2, "0")}:${minutes}:${seconds} ${period}`;
+      }
+
+      function updateClock() {
+        const now = new Date();
+        try {
+          if (typeof Intl !== "undefined" && Intl.DateTimeFormat) {
+            const formatted = new Intl.DateTimeFormat("en-US", {
+              timeZone: "Africa/Lagos",
+              hour: "2-digit",
+              minute: "2-digit",
+              second: "2-digit",
+              hour12: true
+            }).format(now);
+            clockEl.textContent = formatted;
+            return;
+          }
+        } catch (err) {
+          // Fall through to UTC+1 calculation
+        }
+        clockEl.textContent = formatFallbackWAT(now);
+      }
+
+      updateClock();
+      if (appState.nigeriaClockTimerId) {
+        clearInterval(appState.nigeriaClockTimerId);
+      }
+      appState.nigeriaClockTimerId = window.setInterval(updateClock, 1000);
+    }
+
+    /**
+     * Anti-Copy Protection Handlers for Revealed Voucher PIN Boxes
+     */
+    function attachAntiCopyGuards(container) {
+      if (!container) return;
+      const protectedBoxes = container.querySelectorAll("[data-pin-box='true']");
+
+      protectedBoxes.forEach((box) => {
+        const blockAction = (event) => {
+          event.preventDefault();
+          showToast("Copying is disabled! Dial *311*PIN# manually on your phone keypad.", "error");
+          return false;
+        };
+
+        box.addEventListener("copy", blockAction);
+        box.addEventListener("cut", blockAction);
+        box.addEventListener("contextmenu", (e) => e.preventDefault());
+        box.addEventListener("dragstart", (e) => e.preventDefault());
+        box.addEventListener("selectstart", (e) => e.preventDefault());
+      });
+    }
+
+    /**
+     * Render the 3 Network Airtime Cards (Locked vs Live Unlocked vs Demo Preview)
+     */
+    function renderNetworkVault(mode) {
+      // Avoid unnecessary DOM thrashing if state has not changed
+      if (appState.lastVaultState === mode) return;
+      appState.lastVaultState = mode;
+
+      const vaultStatusBadge = document.getElementById("vault-status-badge");
+      const liveBanner = document.getElementById("live-unlocked-banner");
+      const demoWarningBanner = document.getElementById("demo-warning-banner");
+      const networkCardsGrid = document.getElementById("network-cards-grid");
+
+      if (!vaultStatusBadge || !liveBanner || !demoWarningBanner || !networkCardsGrid) return;
+
+      if (mode === "demo") {
+        vaultStatusBadge.className = "self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-400/20 text-amber-300 border border-amber-400/50";
+        vaultStatusBadge.innerHTML = '<i class="fa-solid fa-eye"></i><span>DEMO PREVIEW MODE (SAMPLE ONLY)</span>';
+        liveBanner.classList.add("hidden");
+        demoWarningBanner.classList.remove("hidden");
+      } else if (mode === "live") {
+        vaultStatusBadge.className = "self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/40";
+        vaultStatusBadge.innerHTML = '<i class="fa-solid fa-lock-open"></i><span>VAULT UNLOCKED • LIVE NOW!</span>';
+        liveBanner.classList.remove("hidden");
+        demoWarningBanner.classList.add("hidden");
+      } else {
+        vaultStatusBadge.className = "self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30";
+        vaultStatusBadge.innerHTML = '<i class="fa-solid fa-lock"></i><span>Vault Locked Until Drop Time</span>';
+        liveBanner.classList.add("hidden");
+        demoWarningBanner.classList.add("hidden");
+      }
+
+      const isUnlocked = mode === "live" || mode === "demo";
+
+      networkCardsGrid.innerHTML = GIVEAWAY_CONFIG.vouchers
+        .map((voucher) => {
+          if (!isUnlocked) {
+            return `
+              <article class="rounded-3xl bg-royal-900/90 border ${voucher.borderAccent} p-6 flex flex-col justify-between shadow-xl ${voucher.glowColor} relative overflow-hidden">
+                <div class="flex items-center justify-between mb-5">
+                  <span class="px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider ${voucher.badgeBg} ${voucher.badgeText} shadow-sm">
+                    ${escapeHtml(voucher.network)}
+                  </span>
+                  <span class="text-lg font-black text-amber-400">${escapeHtml(voucher.amount)}</span>
+                </div>
+
+                <div class="my-4 p-4 rounded-2xl bg-royal-950/90 border border-purple-500/20 text-center space-y-2">
+                  <div class="w-10 h-10 rounded-full bg-amber-500/15 text-amber-400 flex items-center justify-center mx-auto">
+                    <i class="fa-solid fa-lock"></i>
+                  </div>
+                  <p class="font-mono text-base tracking-widest text-purple-300/60 select-none">••••-••••-••••-••••</p>
+                  <p class="text-[11px] text-purple-300/70">Reveals at Dec 11, 6:00 PM</p>
+                </div>
+
+                <button
+                  type="button"
+                  disabled
+                  class="w-full py-3 px-4 rounded-xl bg-royal-800/80 text-purple-300/60 border border-purple-500/20 text-xs font-bold uppercase tracking-wider cursor-not-allowed flex items-center justify-center gap-2"
+                >
+                  <i class="fa-solid fa-clock"></i>
+                  <span>Waiting for Timer</span>
+                </button>
+              </article>
+            `;
+          }
+
+          const isDemo = mode === "demo";
+          const displayedPin = isDemo ? voucher.demoPin : voucher.pin;
+          const pinLabel = isDemo ? "SAMPLE DEMO PIN (NOT REAL)" : "RECHARGE VOUCHER PIN";
+          const statusTag = isDemo ? "DEMO SAMPLE" : "ACTIVE DROP";
+          const statusClasses = isDemo
+            ? "bg-amber-400/20 text-amber-300 border border-amber-400/40"
+            : "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30";
+
+          return `
+            <article class="rounded-3xl bg-gradient-to-b from-royal-800 to-royal-950 border-2 ${voucher.borderAccent} p-6 flex flex-col justify-between shadow-2xl ${voucher.glowColor} relative overflow-hidden">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span class="px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider ${voucher.badgeBg} ${voucher.badgeText} shadow-md">
+                    ${escapeHtml(voucher.network)} ${escapeHtml(voucher.amount)}
+                  </span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg ${statusClasses}">
+                    ${statusTag}
+                  </span>
+                </div>
+
+                <div
+                  data-pin-box="true"
+                  class="my-3 p-4 rounded-2xl bg-royal-950 border border-amber-400/40 text-center space-y-2 select-none"
+                >
+                  <span class="text-[10px] uppercase tracking-widest text-amber-400 font-bold block">${pinLabel}</span>
+                  <p class="font-mono text-base sm:text-lg font-extrabold tracking-widest text-white select-none pointer-events-none">
+                    ${escapeHtml(displayedPin)}
+                  </p>
+                  <p class="text-[11px] text-purple-300/80">
+                    Dial Manually: <span class="font-mono font-bold text-amber-300">*311*PIN#</span> or
+                    <span class="font-mono text-purple-200">${escapeHtml(voucher.altUssd)}</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-3 p-3 rounded-xl bg-royal-900/90 border border-purple-500/25 text-center space-y-1">
+                <p class="text-xs font-bold text-amber-300 flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-keyboard"></i>
+                  <span>Manual Keypad Dial Only</span>
+                </p>
+                <p class="text-[11px] text-purple-200/80 leading-snug">
+                  Copy-paste is disabled. Type the digits directly into your phone dialer!
+                </p>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      if (isUnlocked) {
+        attachAntiCopyGuards(networkCardsGrid);
+      }
+    }
+
+    /**
+     * Live Countdown Engine to GIVEAWAY_CONFIG.dropDateTime
+     */
+    function startCountdown() {
+      if (appState.countdownTimerId) {
+        clearInterval(appState.countdownTimerId);
+      }
+
+      const parsedTarget = Date.parse(GIVEAWAY_CONFIG.dropDateTime);
+      const targetTimestamp = Number.isFinite(parsedTarget)
+        ? parsedTarget
+        : Date.UTC(2026, 11, 11, 17, 0, 0); // Fallback: Dec 11, 2026 18:00 WAT (17:00 UTC)
+
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const minutesEl = document.getElementById("cd-minutes");
+      const secondsEl = document.getElementById("cd-seconds");
+
+      function tick() {
+        const now = Date.now();
+        const rawRemaining = targetTimestamp - now;
+        const remainingMs = appState.isDemoMode ? 0 : Math.max(0, rawRemaining);
+
+        if (remainingMs === 0) {
+          if (daysEl) daysEl.textContent = "00";
+          if (hoursEl) hoursEl.textContent = "00";
+          if (minutesEl) minutesEl.textContent = "00";
+          if (secondsEl) secondsEl.textContent = "00";
+
+          const nextMode = appState.isDemoMode ? "demo" : "live";
+          const wasLocked = appState.lastVaultState === "locked";
+          renderNetworkVault(nextMode);
+
+          if (wasLocked && nextMode === "live") {
+            showToast("Airtime Vault Unlocked! Dial *311*PIN# fast!");
+          }
+          return;
+        }
+
+        renderNetworkVault("locked");
+
+        const days = Math.floor(remainingMs / 86400000);
+        const hours = Math.floor((remainingMs % 86400000) / 3600000);
+        const minutes = Math.floor((remainingMs % 3600000) / 60000);
+        const seconds = Math.floor((remainingMs % 60000) / 1000);
+
+        if (daysEl) daysEl.textContent = String(days).padStart(2, "0");
+        if (hoursEl) hoursEl.textContent = String(hours).padStart(2, "0");
+        if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, "0");
+        if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, "0");
+      }
+
+      tick();
+      appState.countdownTimerId = window.setInterval(tick, 1000);
+    }
+
+    /**
+     * Render Participant Dashboard and transition from Registration Gate
+     */
+    function showDashboard(participant) {
+      const registrationGate = document.getElementById("registration-gate");
+      const dashboard = document.getElementById("participant-dashboard");
+
+      document.getElementById("dash-name").textContent = participant.fullName;
+      document.getElementById("dash-phone").textContent = participant.phoneNumber;
+      document.getElementById("dash-network").textContent = participant.network || "All Networks";
+      document.getElementById("dash-pass-id").textContent = `PASS #${participant.passId}`;
+      document.getElementById("dash-time").textContent = participant.registeredAt;
+      document.getElementById("dash-avatar").textContent = participant.fullName.trim().charAt(0).toUpperCase();
+
+      registrationGate.classList.add("hidden");
+      dashboard.classList.remove("hidden");
+
+      startCountdown();
+    }
+
+    /**
+     * Validate Nigerian Phone Number (supports 080..., +234..., 234...)
+     */
+    function isValidNigerianPhone(rawPhone) {
+      const digits = rawPhone.replace(/\D/g, "");
+      if (digits.length === 11 && digits.startsWith("0")) return true;
+      if (digits.length === 13 && digits.startsWith("234")) return true;
+      return digits.length >= 10 && digits.length <= 15;
+    }
+
+    /**
+     * Initialize All Event Listeners & Initial View on DOM Ready
+     */
+    document.addEventListener("DOMContentLoaded", function () {
+      const targetDateLabel = document.getElementById("target-date-label");
+      if (targetDateLabel) {
+        targetDateLabel.textContent = `Target Drop: ${GIVEAWAY_CONFIG.dropDisplayLabel}`;
+      }
+
+      startNigeriaLiveClock();
+
+      const registrationGate = document.getElementById("registration-gate");
+      const registrationForm = document.getElementById("registration-form");
+      const participantDashboard = document.getElementById("participant-dashboard");
+      const formErrorBox = document.getElementById("form-error-box");
+      const formErrorText = document.getElementById("form-error-text");
+      const editProfileBtn = document.getElementById("edit-profile-btn");
+      const demoToggleBtn = document.getElementById("demo-toggle-btn");
+      const demoToggleText = document.getElementById("demo-toggle-text");
+
+      function showFormError(msg) {
+        if (!formErrorBox || !formErrorText) return;
+        formErrorText.textContent = msg;
+        formErrorBox.classList.remove("hidden");
+      }
+
+      function clearFormError() {
+        if (!formErrorBox) return;
+        formErrorBox.classList.add("hidden");
+      }
+
+      // Check existing saved participant session
+      const savedParticipant = SafeStorage.get(STORAGE_KEY);
+      if (savedParticipant && savedParticipant.fullName && savedParticipant.phoneNumber) {
+        showDashboard(savedParticipant);
+      } else {
+        registrationGate.classList.remove("hidden");
+        participantDashboard.classList.add("hidden");
+      }
+
+      // Registration Form Submit Handler
+      registrationForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        clearFormError();
+
+        const fullNameInput = document.getElementById("full-name").value.trim();
+        const phoneInput = document.getElementById("phone-number").value.trim();
+        const networkInput = document.getElementById("preferred-network").value;
+
+        if (fullNameInput.length < 2) {
+          showFormError("Please enter your full name (at least 2 characters).");
+          showToast("Please enter your full name to continue.", "error");
+          return;
+        }
+
+        if (!isValidNigerianPhone(phoneInput)) {
+          showFormError("Please enter a valid Nigerian phone number (e.g., 0801 234 5678).");
+          showToast("Please enter a valid phone number.", "error");
+          return;
+        }
+
+        const existing = SafeStorage.get(STORAGE_KEY);
+        const passId = existing && existing.passId
+          ? existing.passId
+          : `AKK-${Math.floor(1000 + Math.random() * 9000)}`;
+
+        const now = new Date();
+        const registeredAt = now.toLocaleDateString("en-US", {
+          month: "short",
+          day: "numeric",
+          hour: "2-digit",
+          minute: "2-digit"
+        });
+
+        const participant = {
+          fullName: fullNameInput,
+          phoneNumber: phoneInput,
+          network: networkInput,
+          passId,
+          registeredAt
+        };
+
+        SafeStorage.set(STORAGE_KEY, participant);
+        showToast(`Welcome, ${participant.fullName}! Your dashboard is ready.`);
+        showDashboard(participant);
+      });
+
+      // Reset / Edit Participant Details Button
+      editProfileBtn.addEventListener("click", function () {
+        clearFormError();
+        const saved = SafeStorage.get(STORAGE_KEY);
+        if (saved) {
+          document.getElementById("full-name").value = saved.fullName || "";
+          document.getElementById("phone-number").value = saved.phoneNumber || "";
+          document.getElementById("preferred-network").value = saved.network || "All Networks";
+        }
+
+        participantDashboard.classList.add("hidden");
+        registrationGate.classList.remove("hidden");
+      });
+
+      // Demo Preview Mode Toggle Button
+      demoToggleBtn.addEventListener("click", function () {
+        if (participantDashboard.classList.contains("hidden")) {
+          showToast("Register your name & phone first to view your dashboard!", "error");
+          return;
+        }
+
+        appState.isDemoMode = !appState.isDemoMode;
+        appState.lastVaultState = null; // Force clean re-render
+
+        if (appState.isDemoMode) {
+          demoToggleText.textContent = "Exit Demo Preview (Back to Live Countdown)";
+          demoToggleBtn.classList.add("bg-amber-500", "text-royal-950");
+          demoToggleBtn.classList.remove("bg-royal-800", "text-amber-300");
+          showToast("Demo Preview Active: Showing sample layout only (not real codes).");
+        } else {
+          demoToggleText.textContent = "Preview How It Works (Demo Mode)";
+          demoToggleBtn.classList.remove("bg-amber-500", "text-royal-950");
+          demoToggleBtn.classList.add("bg-royal-800", "text-amber-300");
+          showToast("Exited Demo Preview. Back to live concert countdown.");
+        }
+
+        startCountdown();
+      });
+    });
+  </script>
+</body>
+</html>
